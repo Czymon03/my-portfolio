@@ -1,0 +1,10 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-slate-900 text-slate-100 font-sans antialiased; }
+  ::selection { background: #3b82f6; color: #fff; }
+}
