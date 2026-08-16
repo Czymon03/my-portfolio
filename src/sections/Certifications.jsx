@@ -4,10 +4,10 @@ import { motion } from 'framer-motion';
 import { Award } from 'lucide-react';
 
 const certs = [
-  'Cisco Networking Academy – Introduction to Cybersecurity (2026)',
-  'Anthropic AI Fluency – AI Capabilities & Limitations (2026)',
-  'Oracle Java Fundamentals (2023)',
-  'Linux Professional Institute – Systems Administration: Linux-Based (2023)'
+  { title: 'Cisco Networking Academy – Introduction to Cybersecurity (2026)', file: 'intro-cybersec.pdf' },
+  { title: 'Anthropic AI Fluency – AI Capabilities & Limitations (2026)', file: 'ai-fluency.pdf' },
+  { title: 'Oracle Java Fundamentals (2023)', file: 'java-funds.pdf' },
+  { title: 'Linux Professional Institute – Systems Administration: Linux-Based (2023)', file: 'sys-ad-cert.pdf' }
 ];
 
 const Certifications = () => {
@@ -19,7 +19,7 @@ const Certifications = () => {
           {certs.map((cert, i) => (
             <div key={i} className="glass p-4 rounded-xl border border-slate-700/40 flex items-center gap-3 hover:border-blue-500/40 transition">
               <Award className="text-blue-400" size={18} />
-              <span className="text-sm text-slate-200">{cert}</span>
+              <a href={`/${cert.file}`} target="_blank" rel="noreferrer" className="text-sm text-slate-200 hover:text-blue-300">{cert.title}</a>
             </div>
           ))}
         </div>

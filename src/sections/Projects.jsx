@@ -41,17 +41,13 @@ const Projects = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((proj, idx) => (
             <div key={idx} className="glass p-5 rounded-xl border border-slate-700/40 hover:border-blue-500/40 transition-all flex flex-col">
-              <div className="text-5xl mb-2">{proj.img}</div>
               <h3 className="text-xl font-semibold text-slate-100">{proj.title}</h3>
               <p className="text-cyan-300 text-sm mb-2">{proj.subtitle}</p>
               <p className="text-slate-300 text-sm flex-1 mb-3">{proj.desc}</p>
               <div className="flex flex-wrap gap-2 mb-4">
                 {proj.tags.map(tag => <span key={tag} className="bg-slate-800/60 text-xs px-2 py-1 rounded-full border border-slate-700/50 text-slate-300">{tag}</span>)}
               </div>
-              <div className="flex gap-3 mt-auto">
-                <button className="bg-slate-800 hover:bg-slate-700 p-2 rounded-lg transition"><Github size={18} /></button>
-                <button className={`p-2 rounded-lg transition ${proj.demo ? 'bg-blue-600 hover:bg-blue-700' : 'bg-slate-700/30 cursor-not-allowed opacity-50'}`} disabled={!proj.demo}><ExternalLink size={18} /></button>
-              </div>
+              
             </div>
           ))}
         </div>
