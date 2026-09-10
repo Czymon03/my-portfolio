@@ -30,6 +30,24 @@ const projects = [
     img: '🅿️',
     github: '#',
     demo: null
+  },
+  {
+    title: 'Password Tester & Generator',
+    subtitle: 'Security Web App',
+    desc: 'A web application that evaluates password strength in real time and generates secure, randomized passwords. It provides instant feedback based on password complexity, helping users create stronger credentials and improve their online security.',
+    tags: ['Password Security', 'JavaScript', 'UI/UX', 'Random Generator'],
+    img: '🔐',
+    github: '#',
+    demo: null
+  },
+  {
+    title: 'Dermatology Appointment Scheduling System',
+    subtitle: 'Java Console Application',
+    desc: 'A simple Java console application that allows users to book dermatologist appointments. The program collects patient information, validates user input, automatically assigns an appointment based on the selected skin condition, and generates a text receipt of the appointment.',
+    tags: ['Java', 'Console App', 'Appointment System', 'Input Validation'],
+    img: '🩺',
+    github: '#',
+    demo: null
   }
 ];
 
